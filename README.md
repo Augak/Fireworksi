@@ -1,68 +1,54 @@
 # Fireworksi
 
+![Fireworksi — digital celebrations](docs/assets/fireworksi-banner.svg)
+
 **Create a celebration worth remembering.**
 
-Fireworksi is a digital celebration platform in development. It aims to bring together interactive digital fireworks, personalised shareable celebrations, creative inspiration and practical education about real-fireworks safety.
+Fireworksi is an in-development digital celebration project exploring interactive digital fireworks, personalised celebrations and practical, safety-focused learning.
 
-**Live website:** https://fireworksi.netlify.app/  
-**Source repository:** https://github.com/Augak/Fireworksi
+[Current website](https://fireworksi.netlify.app/) · [Source repository](https://github.com/Augak/Fireworksi)
 
-## Project direction
+> **Development status:** This repository currently contains the project README and planning documents. The roadmap describes intended work, not completed features. The existing website and generator are being reviewed before the next development phase.
 
-Fireworksi is being developed around four connected experiences:
+## The idea
 
-- **Create:** interactive digital fireworks and personalised celebration pages.
-- **Discover:** celebration ideas, examples, photography and inspiration.
-- **Learn:** tutorials and evidence-based information about real fireworks, their risks and responsible safety practices.
-- **Connect:** useful celebration resources, vendors and future entertainment.
+Four connected experiences shape the product direction:
 
-## Planned features
+- **Create** — digital fireworks and personalised celebration pages.
+- **Discover** — celebration ideas, examples, photography and inspiration.
+- **Learn** — researched fireworks history, science, impacts and responsible safety guidance.
+- **Connect** — useful celebration resources, providers and future entertainment.
 
-- [ ] Review and improve the existing one-page website while preserving its working fireworks experience.
-- [ ] Build mobile-first navigation and an accessible page structure.
-- [ ] Create a personalised Celebration Studio for names, messages, themes and effects.
-- [ ] Generate shareable celebration links without requiring visitor accounts.
-- [ ] Add a first-visit tutorial with a replay option.
-- [ ] Publish Inspiration & Guides covering fireworks history, science, health and environmental impacts, safety, event responsibility and photography.
-- [ ] Add a curated Stores directory for celebration products and services.
-- [ ] Add a Games page marked **Coming soon** until games are genuinely available.
-- [ ] Add a gallery and useful partner/resource links.
-- [ ] Improve technical SEO, performance, accessibility, privacy and analytics.
-- [ ] Prepare the site for an AdSense eligibility review; approval is not guaranteed.
+These are goals, not a list of features already shipped.
 
-## Development principles
+## What is planned
 
-- Mobile-first and usable on lower-powered Android devices.
-- Fast loading, low-bandwidth friendly and progressively enhanced.
-- Accessible keyboard navigation, semantic markup and screen-reader support.
-- Real working features; no fake controls or misleading placeholders.
-- Privacy-conscious handling of celebration messages and shared links.
-- Respect reduced-motion preferences; sound is opt-in.
-- Digital fireworks are clearly distinguished from physical fireworks.
-- Physical-fireworks content is educational and safety-focused. It will not provide instructions for manufacturing, modifying or combining explosive materials.
+The roadmap prioritises reviewing the existing site, preserving the working fireworks experience, and improving mobile usability and accessibility. Later stages explore a guided Celebration Studio, shareable links, a skippable tutorial, researched guides, a curated directory, and a games area clearly marked as coming soon until it exists.
 
-## Technology direction
+See the [product roadmap](docs/PRODUCT-ROADMAP.md), [launch checklist](docs/launch-checklist.md), and [release gates](docs/release-gates.md).
 
-The final stack will be confirmed after the existing website source is reviewed. Current candidates include HTML, CSS and JavaScript, Three.js for selected visual effects, Supabase for shareable celebration data, and Netlify for hosting. Remotion may be considered for a later video-export feature.
+## Project principles
 
-These are planned options, not claims that integrations are already configured.
+- Mobile-first, lightweight and usable on lower-powered Android devices.
+- Accessible semantics, keyboard navigation and screen-reader support.
+- Respect reduced-motion preferences; sound stays opt-in.
+- Clearly distinguish digital effects from physical fireworks.
+- Keep physical-fireworks material educational and safety-focused; do not publish explosive construction instructions.
+- Treat celebration messages and shared links with privacy and data minimisation in mind.
+- Prefer real, tested functionality over fake controls or placeholder claims.
 
-## Getting started
+## Development
 
-The original website source and dependencies are being reviewed before local development instructions are finalised. Exact setup and deployment commands will be documented after the source is inspected.
+Local setup instructions will be added after the current site source and dependencies have been reviewed. Technology choices in planning documents are candidates, not confirmed integrations.
 
 ## Contributing
 
-Bug reports and thoughtful suggestions are welcome through GitHub Issues. Please describe expected behaviour, actual behaviour and steps to reproduce an issue. Do not include private information, access tokens or security-sensitive details in public issues.
-
-## Security
-
-Do not publish secrets, credentials or private user data in this repository. Report suspected vulnerabilities privately to the repository owner.
+Bug reports and thoughtful suggestions are welcome via [GitHub Issues](https://github.com/Augak/Fireworksi/issues). Include expected behaviour, actual behaviour and reproduction steps. Do not post secrets or private user information.
 
 ## Licence
 
-No open-source licence has been selected. Until a licence is added, the code remains subject to applicable copyright law; public visibility does not grant permission to reuse it.
+No open-source licence has been selected for this repository. Until one is added, public visibility does not grant permission to reuse the code.
 
 ---
 
-**Fireworksi — Create a celebration worth remembering.**
+**Fireworksi — create a celebration worth remembering.**
