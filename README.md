@@ -1,1 +1,54 @@
-# Fireworksi\n\n![Fireworksi — digital celebrations](docs/assets/fireworksi-banner.svg)\n\n**Create a celebration worth remembering.**\n\nFireworksi is an in-development digital celebration project exploring interactive digital fireworks, personalised celebrations and practical, safety-focused learning.\n\n[Current website](https://fireworksi.netlify.app/) · [Source repository](https://github.com/Augak/Fireworksi)\n\n> **Development status:** This repository currently contains the project README and planning documents. The roadmap describes intended work, not completed features. The existing website and generator are being reviewed before the next development phase.\n\n## The idea\n\nFour connected experiences shape the product direction:\n\n- **Create** — digital fireworks and personalised celebration pages.\n- **Discover** — celebration ideas, examples, photography and inspiration.\n- **Learn** — researched fireworks history, science, impacts and responsible safety guidance.\n- **Connect** — useful celebration resources, providers and future entertainment.\n\nThese are goals, not a list of features already shipped.\n\n## What is planned\n\nThe roadmap prioritises reviewing the existing site, preserving the working fireworks experience, and improving mobile usability and accessibility. Later stages explore a guided Celebration Studio, shareable links, a skippable tutorial, researched guides, a curated directory, and a games area clearly marked as coming soon until it exists.\n\nSee the [product roadmap](docs/PRODUCT-ROADMAP.md), [launch checklist](docs/launch-checklist.md), and [release gates](docs/release-gates.md).\n\n## Project principles\n\n- Mobile-first, lightweight and usable on lower-powered Android devices.\n- Accessible semantics, keyboard navigation and screen-reader support.\n- Respect reduced-motion preferences; sound stays opt-in.\n- Clearly distinguish digital effects from physical fireworks.\n- Keep physical-fireworks material educational and safety-focused; do not publish explosive construction instructions.\n- Treat celebration messages and shared links with privacy and data minimisation in mind.\n- Prefer real, tested functionality over fake controls or placeholder claims.\n\n## Development\n\nLocal setup instructions will be added after the current site source and dependencies have been reviewed. Technology choices in planning documents are candidates, not confirmed integrations.\n\n## Contributing\n\nBug reports and thoughtful suggestions are welcome via [GitHub Issues](https://github.com/Augak/Fireworksi/issues). Include expected behaviour, actual behaviour and reproduction steps. Do not post secrets or private user information.\n\n## Licence\n\nNo open-source licence has been selected for this repository. Until one is added, public visibility does not grant permission to reuse the code.\n\n---\n\n**Fireworksi — create a celebration worth remembering.**
+# Fireworksi
+
+![Fireworksi — digital celebrations](docs/assets/fireworksi-banner.svg)
+
+**Create a celebration worth remembering.**
+
+Fireworksi is an in-development digital celebration project exploring interactive digital fireworks, personalised celebrations and practical, safety-focused learning.
+
+[Current website](https://fireworksi.netlify.app/) · [Source repository](https://github.com/Augak/Fireworksi)
+
+> **Development status:** This repository currently contains the project README and planning documents. The roadmap describes intended work, not completed features. The existing website and generator are being reviewed before the next development phase.
+
+## The idea
+
+Four connected experiences shape the product direction:
+
+- **Create** — digital fireworks and personalised celebration pages.
+- **Discover** — celebration ideas, examples, photography and inspiration.
+- **Learn** — researched fireworks history, science, impacts and responsible safety guidance.
+- **Connect** — useful celebration resources, providers and future entertainment.
+
+These are goals, not a list of features already shipped.
+
+## What is planned
+
+The roadmap prioritises reviewing the existing site, preserving the working fireworks experience, and improving mobile usability and accessibility. Later stages explore a guided Celebration Studio, shareable links, a skippable tutorial, researched guides, a curated directory, and a games area clearly marked as coming soon until it exists.
+
+See the [product roadmap](docs/PRODUCT-ROADMAP.md), [launch checklist](docs/launch-checklist.md), and [release gates](docs/release-gates.md).
+
+## Project principles
+
+- Mobile-first, lightweight and usable on lower-powered Android devices.
+- Accessible semantics, keyboard navigation and screen-reader support.
+- Respect reduced-motion preferences; sound stays opt-in.
+- Clearly distinguish digital effects from physical fireworks.
+- Keep physical-fireworks material educational and safety-focused; do not publish explosive construction instructions.
+- Treat celebration messages and shared links with privacy and data minimisation in mind.
+- Prefer real, tested functionality over fake controls or placeholder claims.
+
+## Development
+
+Local setup instructions will be added after the current site source and dependencies have been reviewed. Technology choices in planning documents are candidates, not confirmed integrations.
+
+## Contributing
+
+Bug reports and thoughtful suggestions are welcome via [GitHub Issues](https://github.com/Augak/Fireworksi/issues). Include expected behaviour, actual behaviour and reproduction steps. Do not post secrets or private user information.
+
+## Licence
+
+No open-source licence has been selected for this repository. Until one is added, public visibility does not grant permission to reuse the code.
+
+---
+
+**Fireworksi — create a celebration worth remembering.**
